@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.18",
+  "current": "v0.6.19",
   "build": {
-    "version": "v0.6.18",
-    "sha": "2047fa9",
-    "date": "2026-11-21 23:45"
+    "version": "v0.6.19",
+    "sha": "25abb03",
+    "date": "2026-12-12 13:56"
   },
   "entries": [
+    {
+      "version": "v0.6.19",
+      "title": "One more match",
+      "date": "2026-12-12",
+      "time": "13:56",
+      "sha": "25abb03",
+      "kind": "playtest",
+      "bullets": [
+        "Fewer taps between matches. After the final whistle, Next match takes you straight to the next kick-off: no stop on the desk, no separate Next week. Back to the desk is still there if you want to tinker. If something needs you first (an event to answer, a tip, a warning about the ground), you land on the desk as before."
+      ]
+    },
     {
       "version": "v0.6.18",
       "title": "Training you can push",

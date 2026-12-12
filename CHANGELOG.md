@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.19: One more match
+
+_12 Dec 2026, 1:56 pm UK · build 25abb03_
+
+- Fewer taps between matches. After the final whistle, Next match takes you straight to the next kick-off: no stop on the desk, no separate Next week. Back to the desk is still there if you want to tinker. If something needs you first (an event to answer, a tip, a warning about the ground), you land on the desk as before.
+
 ## v0.6.18: Training you can push
 
 _21 Nov 2026, 11:45 pm UK · build 2047fa9_
