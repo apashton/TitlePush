@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.20: What’s at stake
+
+_17 Dec 2026, 9:26 pm UK · build f4ad18a_
+
+- Every match now tells you why it matters. The match card and the kick-off screen pick out the story: a title or relegation six-pointer, a win that would take you top or seal it, how far off the places you are in the run-in, derby day, a cup semi-final or a giant-killing, a side that beat you earlier in the season, or the run you’re on.
+
 ## v0.6.19: One more match
 
 _12 Dec 2026, 1:56 pm UK · build 25abb03_

@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.19",
+  "current": "v0.6.20",
   "build": {
-    "version": "v0.6.19",
-    "sha": "25abb03",
-    "date": "2026-12-12 13:56"
+    "version": "v0.6.20",
+    "sha": "f4ad18a",
+    "date": "2026-12-17 21:26"
   },
   "entries": [
+    {
+      "version": "v0.6.20",
+      "title": "What’s at stake",
+      "date": "2026-12-17",
+      "time": "21:26",
+      "sha": "f4ad18a",
+      "kind": "playtest",
+      "bullets": [
+        "Every match now tells you why it matters. The match card and the kick-off screen pick out the story: a title or relegation six-pointer, a win that would take you top or seal it, how far off the places you are in the run-in, derby day, a cup semi-final or a giant-killing, a side that beat you earlier in the season, or the run you’re on."
+      ]
+    },
     {
       "version": "v0.6.19",
       "title": "One more match",
