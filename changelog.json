@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.20",
+  "current": "v0.6.21",
   "build": {
-    "version": "v0.6.20",
-    "sha": "f4ad18a",
-    "date": "2026-12-17 21:26"
+    "version": "v0.6.21",
+    "sha": "8952743",
+    "date": "2026-12-18 10:35"
   },
   "entries": [
+    {
+      "version": "v0.6.21",
+      "title": "The season so far",
+      "date": "2026-12-18",
+      "time": "10:35",
+      "sha": "8952743",
+      "kind": "playtest",
+      "bullets": [
+        "When a match has no story of its own, the match card and the kick-off screen now tell you where your season stands: your place in the table, how far you are off the promotion places or clear of them, and how many matches are left. At the start of a season it reminds you how last season ended and what this one is for."
+      ]
+    },
     {
       "version": "v0.6.20",
       "title": "What’s at stake",

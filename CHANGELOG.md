@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.21: The season so far
+
+_18 Dec 2026, 10:35 am UK · build 8952743_
+
+- When a match has no story of its own, the match card and the kick-off screen now tell you where your season stands: your place in the table, how far you are off the promotion places or clear of them, and how many matches are left. At the start of a season it reminds you how last season ended and what this one is for.
+
 ## v0.6.20: What’s at stake
 
 _17 Dec 2026, 9:26 pm UK · build f4ad18a_
