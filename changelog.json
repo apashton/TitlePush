@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.21",
+  "current": "v0.6.22",
   "build": {
-    "version": "v0.6.21",
-    "sha": "8952743",
-    "date": "2026-12-18 10:35"
+    "version": "v0.6.22",
+    "sha": "efb054f",
+    "date": "2026-12-22 11:47"
   },
   "entries": [
+    {
+      "version": "v0.6.22",
+      "title": "Straight past the rounds you’re not in",
+      "date": "2026-12-22",
+      "time": "11:47",
+      "sha": "efb054f",
+      "kind": "playtest",
+      "bullets": [
+        "Next match now carries on past a midweek cup round your club isn’t playing in, playing the other matches for you, instead of stopping on the desk at “You’re not playing in this round”. If something needs you first (an event to answer, a tip, a warning about the ground), you still land on the desk."
+      ]
+    },
     {
       "version": "v0.6.21",
       "title": "The season so far",

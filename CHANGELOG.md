@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.22: Straight past the rounds you’re not in
+
+_22 Dec 2026, 11:47 am UK · build efb054f_
+
+- Next match now carries on past a midweek cup round your club isn’t playing in, playing the other matches for you, instead of stopping on the desk at “You’re not playing in this round”. If something needs you first (an event to answer, a tip, a warning about the ground), you still land on the desk.
+
 ## v0.6.21: The season so far
 
 _18 Dec 2026, 10:35 am UK · build 8952743_
