@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.22",
+  "current": "v0.6.23",
   "build": {
-    "version": "v0.6.22",
-    "sha": "efb054f",
-    "date": "2026-12-22 11:47"
+    "version": "v0.6.23",
+    "sha": "a4a576a",
+    "date": "2026-12-25 10:24"
   },
   "entries": [
+    {
+      "version": "v0.6.23",
+      "title": "Where that leaves you",
+      "date": "2026-12-25",
+      "time": "10:24",
+      "sha": "a4a576a",
+      "kind": "playtest",
+      "bullets": [
+        "After a league match, the full-time card now opens with what the result did to your season: whether you went up or down the table, and how close the promotion places are. “Up from 5th to 3rd. Two points off the promotion places.” You no longer have to go back to the desk to find out."
+      ]
+    },
     {
       "version": "v0.6.22",
       "title": "Straight past the rounds you’re not in",

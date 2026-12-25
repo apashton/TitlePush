@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.23: Where that leaves you
+
+_25 Dec 2026, 10:24 am UK · build a4a576a_
+
+- After a league match, the full-time card now opens with what the result did to your season: whether you went up or down the table, and how close the promotion places are. “Up from 5th to 3rd. Two points off the promotion places.” You no longer have to go back to the desk to find out.
+
 ## v0.6.22: Straight past the rounds you’re not in
 
 _22 Dec 2026, 11:47 am UK · build efb054f_
