@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.23",
+  "current": "v0.6.24",
   "build": {
-    "version": "v0.6.23",
-    "sha": "a4a576a",
-    "date": "2026-12-25 10:24"
+    "version": "v0.6.24",
+    "sha": "11ef4f2",
+    "date": "2026-12-29 10:37"
   },
   "entries": [
+    {
+      "version": "v0.6.24",
+      "title": "Next match, without the scroll",
+      "date": "2026-12-29",
+      "time": "10:37",
+      "sha": "11ef4f2",
+      "kind": "playtest",
+      "bullets": [
+        "At full time, Next match and Back to the desk now sit at the top of the full-time card, just under the result and the table line, so you can go straight on without scrolling past the match report. The newspaper, the report and your best performers are all still there, just below."
+      ]
+    },
     {
       "version": "v0.6.23",
       "title": "Where that leaves you",

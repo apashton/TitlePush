@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.24: Next match, without the scroll
+
+_29 Dec 2026, 10:37 am UK · build 11ef4f2_
+
+- At full time, Next match and Back to the desk now sit at the top of the full-time card, just under the result and the table line, so you can go straight on without scrolling past the match report. The newspaper, the report and your best performers are all still there, just below.
+
 ## v0.6.23: Where that leaves you
 
 _25 Dec 2026, 10:24 am UK · build a4a576a_
