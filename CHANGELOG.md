@@ -2,6 +2,12 @@
 
 Every playtest build, newest first. Play the latest at https://apashton.github.io/TitlePush/ .
 
+## v0.6.25: The final table through the close season
+
+_1 Jan 2027, 10:29 am UK · build b432c23_
+
+- In the close season, the league table on the desk and the league screen now shows the table as the season finished. Before, once promotions and relegations were applied, it mixed in the clubs that had just come up or gone down, showing them with no matches played, and could put you in a different place from the season verdict.
+
 ## v0.6.24: Next match, without the scroll
 
 _29 Dec 2026, 10:37 am UK · build 11ef4f2_

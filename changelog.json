@@ -1,12 +1,23 @@
 {
   "name": "Title Push",
-  "current": "v0.6.24",
+  "current": "v0.6.25",
   "build": {
-    "version": "v0.6.24",
-    "sha": "11ef4f2",
-    "date": "2026-12-29 10:37"
+    "version": "v0.6.25",
+    "sha": "b432c23",
+    "date": "2027-01-01 10:29"
   },
   "entries": [
+    {
+      "version": "v0.6.25",
+      "title": "The final table through the close season",
+      "date": "2027-01-01",
+      "time": "10:29",
+      "sha": "b432c23",
+      "kind": "playtest",
+      "bullets": [
+        "In the close season, the league table on the desk and the league screen now shows the table as the season finished. Before, once promotions and relegations were applied, it mixed in the clubs that had just come up or gone down, showing them with no matches played, and could put you in a different place from the season verdict."
+      ]
+    },
     {
       "version": "v0.6.24",
       "title": "Next match, without the scroll",
